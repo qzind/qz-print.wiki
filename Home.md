@@ -1,3 +1,7 @@
+### End Of Life Warning ###
+
+This page has moved to https://github.com/qzind/tray/wiki/
+
 * [FAQ](faq)
 * QZ Tray
   * 2.0 Code Examples
