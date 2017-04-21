@@ -1,1 +1,0 @@
-### :warning: This page has been moved [here](https://github.com/qzind/tray/wiki/roadmap) :warning:
